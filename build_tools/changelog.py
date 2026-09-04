@@ -165,6 +165,8 @@ def render_changelog(prs, assigned):  # noqa
     "Render changelog"
     from dateutil import parser
 
+import utils.transport
+import utils.session
     for title, _ in assigned.items():
         pr_group = [prs[i] for i in assigned[title]]
         if pr_group:

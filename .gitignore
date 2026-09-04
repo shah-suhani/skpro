@@ -18,7 +18,6 @@ __pycache__/*
 .pydevproject
 .settings
 .idea
-.vscode
 
 # Package files
 *.egg
@@ -49,3 +48,5 @@ MANIFEST
 venv/
 env/
 ENV/
+config.bat
+node_modules
